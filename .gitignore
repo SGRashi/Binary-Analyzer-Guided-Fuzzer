@@ -12,4 +12,7 @@ bin/
 .vscode/
 .idea/
 
-test_binaries/binary
+#Ignore compiled executables in the test_binary folder
+test_binaries/my_checksec
+test_binaries/my_objdump
+test_binaries/vuln_bin
