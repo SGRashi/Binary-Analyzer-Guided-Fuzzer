@@ -1,0 +1,15 @@
+# Object files
+*.o
+
+# Generic executables
+*.out
+
+# Build directories
+build/
+bin/
+
+# IDE files
+.vscode/
+.idea/
+
+test_binaries/binary
